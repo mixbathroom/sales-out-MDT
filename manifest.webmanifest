@@ -1,0 +1,29 @@
+{
+  "name": "Beger Sales Out Intelligence",
+  "short_name": "Sales Out",
+  "description": "ติดตามยอดขายและส่วนแบ่งตลาดของทุกสาขา Modern Trade",
+  "lang": "th",
+  "start_url": "./Sales%20out%20MDT.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b2350",
+  "theme_color": "#0b2350",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
